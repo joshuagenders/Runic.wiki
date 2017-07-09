@@ -1,4 +1,9 @@
 ## Runner Concepts
+### Standard structure of a function:
+
+![Runic Functions](images/FunctionDesign.png)
+
+
 ### Functions
 A function will maintain state throughout it's execution. Be careful to manage memory wisely. 
 This decision was made to provide the most control over execution to the test as possible.
