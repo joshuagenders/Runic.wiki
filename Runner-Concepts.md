@@ -1,7 +1,7 @@
 ## Runner Concepts
 ### Standard structure of a function:
 
-![Runic Functions](images/FunctionDesign.png)
+![Runic Functions](https://raw.githubusercontent.com/joshuagenders/Runic/master/images/FunctionDesign.png)
 
 
 ### Functions
