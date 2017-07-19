@@ -1,10 +1,9 @@
 ## Implementing the runner
-### Key Interfaces to implement
-There are many interfaces to implement, and different consequences of implementation design. Some key interfaces are their purpose are detailed below.
 
 #### IStats
 The IStats interface is used to push stats about test execution to a time-series database like graphite or through a proxy like Statsd.
 Implementations using the StatsN and the JustEat Statsd packages are provided in the core library.
+```
     public interface IStatsClient
     {
         void CountPluginLoaded();
@@ -16,6 +15,7 @@ Implementations using the StatsN and the JustEat Statsd packages are provided in
         void CountHttpRequestFailure(string functionName, string responseCode);
         void Time(string functionName, string actionName, Action actionToTime);
     }
+```
 
 #### IRuneClient
 The IRuneClient is used to store and query runes. Runes are queried by functions whenever state is required to perform that function.
