@@ -4,8 +4,6 @@
 #### Concepts
  * [The Framework](https://github.com/joshuagenders/Runic/wiki/The-Framework)
  * [Runner Concepts](https://github.com/joshuagenders/Runic/wiki/Runner-Concepts)
- * [Implementing the Core Interfaces](https://github.com/joshuagenders/Runic/wiki/Implementing-the-Core-Interfaces)
- * [Rune Queries](https://github.com/joshuagenders/Runic/wiki/Rune-Queries)
  * [The Big Picture](https://github.com/joshuagenders/Runic/wiki/The-Big-Picture)
 #### Implementations
  * [Future Features](https://github.com/joshuagenders/Runic/wiki/Future-Features)
