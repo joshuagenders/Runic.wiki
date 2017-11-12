@@ -14,7 +14,4 @@ BeforeEach - Decorates a method to be exected before each function in the class
 AfterEach - Decorates a method to be exected after each function in the class
 ClassInitialise - Decorates a method to be exected upon class instantiation
 ClassTeardown - Decorates a method to be exected upon object disposal
-Function - Decorates a method as a function. A mandatory parameter 'FunctionName' is used to identify the function.
-
-#### TODO Attributes
-MinesRune, Requires, RequiresLinkedRunes - TODO will be used to provide metadata about what runes a function creates and requires
+Function - Decorates a method as a named function.
